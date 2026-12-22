@@ -1,38 +1,58 @@
- ### Hi there 👋
-<p>My name is Thiago Fagundes.</p>
+<div align="center">
 
-- :computer: | <strong>I'm  data scientist </strong>
-- 📫 How to reach me: [Linkedin](https://www.linkedin.com/in/thiago-fagundes/)
+# Hi, I'm Thiago 👋
 
-### <p align="left"><strong> Skills Technologies:</strong><p> 
-<div style="display: inline_block"> 
- <! – <img align="center" alt="TF-ruby" height="50" width="60" src="https://image.flaticon.com/icons/png/512/919/919842.png">
-  <img align="center" alt="TF-python" height="50" width="60" src="https://as1.ftcdn.net/v2/jpg/02/69/37/40/500_F_269374043_29oWqzUTXIQ0Vxha9gLEiyInUAzvzRqr.jpg">
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/thiago-fagundes/)
+[![Substack](https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://fagundesthiago.substack.com)
 
-  <img align="center" alt="TF-HTML" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
-  <img align="center" alt="TF-CSS" height="50" width="60" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="TF-Js" height="50" width="60" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-   <! <img align="center" alt="TF-Node" height="50" width="60" src="https://image.flaticon.com/icons/png/512/919/919825.png"> 
-  <img align="center" alt="TF-Ubuntu" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-plain.svg">
-  <img align="center" alt="TF-Git" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
-  <! –<img align="center" alt="TF-Github" height="50" width="50" src="https://image.flaticon.com/icons/png/128/270/270798.png">
-</div>
-<hr>
-
-<div>
-  <a href="https://github.com/kasts">
-  <img align="center" height="160rem" src="https://github-readme-stats.vercel.app/api?username=kasts&show_icons=true&theme=blue-green&include_all_commits=true&count_private=true"/>
-  <img align="center" height="160rem" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kasts&layout=compact&langs_count=7&theme=blue-green"/>
 </div>
 
-<hr>
-  
-### <p align="left"><strong>Where find me:</strong><p> 
+I've been working with NLP since 2017, back when Transformers were still just a paper 🙂
 
-<div> 
-  <a href="https://www.linkedin.com/in/thiago-fagundes/" alt="Linkedin">
-  <img src="https://img.shields.io/badge/-Linkedin-1C1C1C?style=for-the-badge&logo=Linkedin&logoColor=00FFFF&link=https://www.linkedin.com/in/iuricode"/>
-  </a>  
-</div>
+Today I lead AI teams and build intelligent agents that solve real business problems. Projects I've developed run in 🇧🇷 Brazil, 🇲🇽 Mexico, 🇨🇴 Colombia and 🇦🇷 Argentina.
 
-  
+---
+
+### What I'm doing now
+
+- 🩺 **CEO @ Rafira**, a health tech startup born from NLP research
+- 🧠 **AI Tech Lead @ CEIA**, the largest AI research center in Latin America: leading a team that builds multi-agent systems
+- 📊 **Data Scientist @ Cilia Tecnologia**: NLP and language models in production
+- 🎓 **MSc student in Computer Science @ UFG**, focused on NLP
+- 👨‍🏫 **University professor** in Computer Science and Systems Analysis & Development programs, teaching Python, C and mathematical logic
+- 🤝 **Founder of Go.IAs**, an AI community in Goiás, Brazil
+
+---
+
+### What I work with
+
+`Intelligent agents` `Multi-agent architectures` `RAG` `LLM evaluation` `LLM observability` `Guardrails` `Context engineering` `NLP` `Text-to-SQL` `Technical leadership`
+
+### Tech
+
+**AI**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![Langfuse](https://img.shields.io/badge/Langfuse-0A0A0A?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-B45309?style=flat-square&logo=huggingface&logoColor=white)
+![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square)
+
+**Backend**<br>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Ruby on Rails](https://img.shields.io/badge/Ruby%20on%20Rails-D30001?style=flat-square&logo=rubyonrails&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square)
+![RSpec](https://img.shields.io/badge/RSpec-A91401?style=flat-square)
+
+**Cloud**<br>
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+---
+
+### Writing
+
+I write in Portuguese about AI, governance and why fundamentals matter on [Substack](https://fagundesthiago.substack.com).
