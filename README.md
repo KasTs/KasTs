@@ -2,7 +2,7 @@
 
 <img src="banner.gif" alt="hi there, I'm Thiago Fagundes. Welcome to my GitHub" width="100%">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge)](https://www.linkedin.com/in/thiago-fagundes/)
+[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" height="28">](https://www.linkedin.com/in/thiago-fagundes/)
 [![Substack](https://img.shields.io/badge/Substack-000000?style=for-the-badge&logo=substack&logoColor=00ff41)](https://fagundesthiago.substack.com)
 
 </div>
@@ -24,7 +24,21 @@ Intelligent agents · Multi-agent architectures · RAG · LLM evaluation · LLM 
 
 ### Tech
 
-Python · LangChain · LangGraph · MCP · Langfuse · Hugging Face · spaCy · OpenAI API · FastAPI · Ruby on Rails · PostgreSQL · pgvector · RSpec · AWS · Docker
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="" height="20" align="top">&nbsp;Python &nbsp;·&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/langchain-color.svg" alt="" height="20" align="top">&nbsp;LangChain &nbsp;·&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/langgraph-color.svg" alt="" height="20" align="top">&nbsp;LangGraph &nbsp;·&nbsp;
+<img src="assets/mcp.svg" alt="" height="20" align="top">&nbsp;MCP &nbsp;·&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/langfuse-color.svg" alt="" height="20" align="top">&nbsp;Langfuse &nbsp;·&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/huggingface-color.svg" alt="" height="20" align="top">&nbsp;Hugging&nbsp;Face &nbsp;·&nbsp;
+<img src="https://cdn.simpleicons.org/spacy/09A3D5" alt="" height="20" align="top">&nbsp;spaCy &nbsp;·&nbsp;
+<img src="assets/openai.svg" alt="" height="20" align="top">&nbsp;OpenAI&nbsp;API &nbsp;·&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="" height="20" align="top">&nbsp;FastAPI &nbsp;·&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rails/rails-plain.svg" alt="" height="20" align="top">&nbsp;Ruby&nbsp;on&nbsp;Rails &nbsp;·&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="" height="20" align="top">&nbsp;PostgreSQL &nbsp;·&nbsp;
+pgvector &nbsp;·&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rspec/rspec-original.svg" alt="" height="20" align="top">&nbsp;RSpec &nbsp;·&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/aws-color.svg" alt="" height="20" align="top">&nbsp;AWS &nbsp;·&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="" height="20" align="top">&nbsp;Docker
 
 ### Writing
 
